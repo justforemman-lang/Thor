@@ -1,0 +1,20 @@
+flowchart TD
+    A[Start] --> B[Prospecting & Qualification]
+    B --> C[Initial Contact & Rapport]
+    C --> D[Needs Discovery & Pitch]
+    D --> E[Handle Objections]
+    E --> F{Closing Attempt}
+    F -->|Yes| G[Post-Sale Process]
+    F -->|No| H[Follow-Up/Nurture]
+    G --> I[Analyze & Improve]
+    H --> I
+    I -->|Repeat| B
+[Start]  
+  ↓  
+[Prospecting] → [Rapport] → [Needs Discovery] → [Handle Objections]  
+                      ↓  
+              {Closing Attempt?}  
+            ✓/                 ✖\  
+          [Post-Sale]      [Follow-Up]  
+            ↓                  ↓  
+          [Analyze & Improve] ←┘  
